@@ -1,0 +1,9 @@
+# Python virtual environments
+.venv
+.env
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+*.egg-info/
